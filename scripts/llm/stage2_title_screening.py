@@ -1,3 +1,4 @@
+import os
 import re
 import time
 import requests
@@ -5,10 +6,10 @@ import pandas as pd
 from pathlib import Path
 
 API_KEYS = {
-    "GPT-5.0":       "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",
-    "Gemini-3.0":    "AIzaSyBNDjyP_-DrqBVo96ywXEJEib1nLWwUyys",
-    "Sonnet-4.5":    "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",
-    "Mistral-Med-3": "yzX5pmqLfUUhdUrygtmvPbLwMABNxdOg",
+    "GPT-5.0":       os.environ["OPENAI_API_KEY"],
+    "Gemini-3.0":    os.environ["GEMINI_API_KEY"],
+    "Sonnet-4.5":    os.environ["ANTHROPIC_API_KEY"],
+    "Mistral-Med-3": os.environ["MISTRAL_API_KEY"],
 }
 
 MODELS = {
