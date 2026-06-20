@@ -73,23 +73,3 @@ python scripts/manual/07_stage3_metrics_goldA.py
 python scripts/manual/08_stage3_metrics_goldB_ng.py
 python scripts/llm/generate_figure.py
 ```
-
-## Results — Stage 2 (Title Screening, Gold Standard: 644 of 3,597)
-
-| Model            | Sensitivity | Specificity | PPV   | NPV   |
-|------------------|-------------|-------------|-------|-------|
-| GPT-5.0          | 0.129       | 0.984       | 0.634 | 0.838 |
-| Gemini-3.0       | 0.526       | 0.453       | 0.173 | 0.814 |
-| Sonnet-4.5       | 0.916       | 0.203       | 0.200 | 0.917 |
-| Mistral-Med-3    | 0.568       | 0.544       | 0.214 | 0.853 |
-| Combined (All 4) | 0.935       | 0.131       | 0.190 | 0.902 |
-
-## Results — Stage 3 (Abstract Screening, Gold B = 76 of 644)
-
-| Model            | Sensitivity | Specificity | PPV   | NPV   |
-|------------------|-------------|-------------|-------|-------|
-| GPT-5.0          | 0.092       | 0.986       | 0.467 | 0.890 |
-| Gemini-3.0       | 0.250       | 0.861       | 0.194 | 0.896 |
-| Sonnet-4.5       | 0.303       | 0.917       | 0.329 | 0.908 |
-| Mistral-Med-3    | 0.000       | 0.988       | 0.000 | 0.881 |
-| Combined (All 4) | 0.395       | 0.794       | 0.204 | 0.907 |
